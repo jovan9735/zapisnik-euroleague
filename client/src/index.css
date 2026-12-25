@@ -203,6 +203,7 @@ textarea {
   gap: 4px;
   text-align: center;
   font-family: var(--font-display);
+  font-weight: 400;
   font-size: 28px;
   line-height: 28px;
 }
