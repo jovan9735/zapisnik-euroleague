@@ -2,6 +2,7 @@ import { useState } from "react";
 import { RoundPicker } from "../components/RoundPicker";
 import { MOCK_GAMES, MOCK_TEAMS } from "../data/mockGames";
 import { TeamSelect } from "../components/TeamSelect";
+import { GameRow } from "../components/GameRow";
 
 
 export function GamesPage() {
@@ -16,9 +17,11 @@ export function GamesPage() {
         <>
             <RoundPicker round={round} minRound={15} maxRound={17} onChange={setRound} />
             <TeamSelect teams={MOCK_TEAMS} value={team} onChange={setTeam} />
-            {games.map((game) => (
-                <p key={game.id}>{game.home.name} - {game.away.name}</p>
-            ))}
+            <div className="games-list">
+                {games.map((game) => (
+                    <GameRow key={game.id} game={game} />
+                ))}
+            </div>
 
         </>
 
