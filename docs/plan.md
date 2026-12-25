@@ -158,7 +158,7 @@ Možeš i odmah da tražiš rešenje. Tada ga posle svojim rečima objasniš, da
 
 Posle četvrtog koraka, odnosno 12 sati, imaš aplikaciju koja radi sa probnim podacima. Server i bazu dodaješ tek na nešto što već radi.
 
-- [ ] **1. Postavka i provera API-ja (2 h)**
+- [x] **1. Postavka i provera API-ja (2 h)**
 
   Gotovo je kad se prazna aplikacija pokreće, kod je na GitHubu, a ti imaš sačuvan pravi odgovor API-ja i tip `Game`.
 - [ ] **2. Utakmice sa probnim podacima (4 h)**
