@@ -1,0 +1,240 @@
+{
+  "odigrana": {
+    "id": "ca5535ef-d753-4ba9-bd0b-b965c693a258",
+    "identifier": "E2026_185",
+    "gameCode": 185,
+    "season": {
+      "name": "EuroLeague 2026-27",
+      "code": "E2026",
+      "alias": "2026-27",
+      "competitionCode": "E",
+      "year": 2026,
+      "startDate": "2026-07-01T00:00:00"
+    },
+    "group": {
+      "id": "c3243224-039c-4e93-9e16-12a7f4b2d383",
+      "order": 1,
+      "name": "Group Regular Season",
+      "rawName": "Regular Season"
+    },
+    "phaseType": {
+      "code": "RS",
+      "alias": "REGULAR SEASON",
+      "name": "Regular Season",
+      "isGroupPhase": true
+    },
+    "round": 19,
+    "roundAlias": "Round 19",
+    "roundName": "Round 19",
+    "played": true,
+    "date": "2026-12-22T20:30:00",
+    "confirmedDate": true,
+    "confirmedHour": true,
+    "localTimeZone": 1,
+    "localDate": "2026-12-22T20:30:00",
+    "utcDate": "2026-12-22T19:30:00Z",
+    "local": {
+      "club": {
+        "code": "VIR",
+        "name": "Virtus Bologna",
+        "abbreviatedName": "Virtus Bologna",
+        "editorialName": "Virtus",
+        "tvCode": "VIR",
+        "isVirtual": false,
+        "images": {
+          "crest": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCiezvk/a92d4c3b-9f9c-4163-8a10-bcf8fc15893e.png"
+        }
+      },
+      "score": 113,
+      "standingsScore": 113,
+      "partials": {
+        "partials1": 29,
+        "partials2": 26,
+        "partials3": 35,
+        "partials4": 23,
+        "extraPeriods": {}
+      }
+    },
+    "road": {
+      "club": {
+        "code": "MAD",
+        "name": "Real Madrid",
+        "abbreviatedName": "Real Madrid",
+        "editorialName": "Real",
+        "tvCode": "RMB",
+        "isVirtual": false,
+        "images": {
+          "crest": "https://media-cdn.incrowdsports.com/371b0d9b-9250-4c09-bda7-0686cf024657.png"
+        }
+      },
+      "score": 105,
+      "standingsScore": 105,
+      "partials": {
+        "partials1": 29,
+        "partials2": 26,
+        "partials3": 28,
+        "partials4": 22,
+        "extraPeriods": {}
+      }
+    },
+    "audience": 9457,
+    "audienceConfirmed": true,
+    "socialFeed": "",
+    "operationsCode": null,
+    "referee1": {
+      "code": "OACA",
+      "name": "RYZHYK, BORYS",
+      "alias": "RYZHYK, B.",
+      "country": {
+        "code": "UKR",
+        "name": "Ukraine"
+      },
+      "images": {
+        "verticalSmall": "8868n7x43bynj5fi"
+      },
+      "active": true
+    },
+    "referee2": {
+      "code": "QJMI",
+      "name": "BOUBERT, MAXIME",
+      "alias": "BOUBERT, M.",
+      "country": {
+        "code": "FRA",
+        "name": "France"
+      },
+      "images": {
+        "verticalSmall": "bugv8rk58e6ulyph"
+      },
+      "active": true
+    },
+    "referee3": {
+      "code": 13180,
+      "name": "THEIS, CHRISTIAN",
+      "alias": "THEIS, C.",
+      "country": {
+        "code": "GER",
+        "name": "Germany"
+      },
+      "images": {
+        "verticalSmall": null
+      },
+      "active": true
+    },
+    "referee4": null,
+    "venue": {
+      "name": "UNIPOL HALL",
+      "code": "AAM3",
+      "capacity": 11000,
+      "address": "Via Della Fiera 20, 40127 Bologna, Italy",
+      "images": {
+        "medium": null
+      },
+      "active": true,
+      "notes": ""
+    },
+    "isNeutralVenue": false,
+    "gameStatus": "Confirmed",
+    "winner": null
+  },
+  "neodigrana": {
+    "id": "b4377faa-0f7f-445d-a2c6-d66d20f60f54",
+    "identifier": "E2026_379",
+    "gameCode": 379,
+    "season": {
+      "name": "EuroLeague 2026-27",
+      "code": "E2026",
+      "alias": "2026-27",
+      "competitionCode": "E",
+      "year": 2026,
+      "startDate": "2026-07-01T00:00:00"
+    },
+    "group": {
+      "id": "c3243224-039c-4e93-9e16-12a7f4b2d383",
+      "order": 1,
+      "name": "Group Regular Season",
+      "rawName": "Regular Season"
+    },
+    "phaseType": {
+      "code": "RS",
+      "alias": "REGULAR SEASON",
+      "name": "Regular Season",
+      "isGroupPhase": true
+    },
+    "round": 38,
+    "roundAlias": "Round 38",
+    "roundName": "Round 38",
+    "played": false,
+    "date": "2027-04-16T20:30:00",
+    "confirmedDate": true,
+    "confirmedHour": true,
+    "localTimeZone": 2,
+    "localDate": "2027-04-16T20:30:00",
+    "utcDate": "2027-04-16T18:30:00Z",
+    "local": {
+      "club": {
+        "code": "BAR",
+        "name": "FC Barcelona",
+        "abbreviatedName": "FC Barcelona",
+        "editorialName": "Barca",
+        "tvCode": "BAR",
+        "isVirtual": false,
+        "images": {
+          "crest": "https://media-cdn.incrowdsports.com/35dfa503-e417-481f-963a-bdf6f013763e.png"
+        }
+      },
+      "score": 0,
+      "standingsScore": 0,
+      "partials": {
+        "partials1": 0,
+        "partials2": 0,
+        "partials3": 0,
+        "partials4": 0,
+        "extraPeriods": {}
+      }
+    },
+    "road": {
+      "club": {
+        "code": "PAR",
+        "name": "Partizan Mozzart Bet Belgrade",
+        "abbreviatedName": "Partizan",
+        "editorialName": "Partizan",
+        "tvCode": "PAR",
+        "isVirtual": false,
+        "images": {
+          "crest": "https://media-cdn.incrowdsports.com/2681304e-77dd-4331-88b1-683078c0fb49.png"
+        }
+      },
+      "score": 0,
+      "standingsScore": 0,
+      "partials": {
+        "partials1": 0,
+        "partials2": 0,
+        "partials3": 0,
+        "partials4": 0,
+        "extraPeriods": {}
+      }
+    },
+    "audience": 0,
+    "audienceConfirmed": false,
+    "socialFeed": "",
+    "operationsCode": null,
+    "referee1": null,
+    "referee2": null,
+    "referee3": null,
+    "referee4": null,
+    "venue": {
+      "name": "PALAU BLAUGRANA",
+      "code": "AMH",
+      "capacity": 7585,
+      "address": "Aristides Maillol Av S/N, 08028 Barcelona",
+      "images": {
+        "medium": null
+      },
+      "active": true,
+      "notes": ""
+    },
+    "isNeutralVenue": false,
+    "gameStatus": "Confirmed",
+    "winner": null
+  }
+}

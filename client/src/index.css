@@ -1,0 +1,80 @@
+:root {
+  --bg: #f1f5f9;
+  --surface: #ffffff;
+  --surface-muted: #dce5ef;
+  --text: #14213d;
+  --text-muted: #4a5870;
+  --accent: #1f4fd8;
+  --pencil: #c8321f;
+  --border: #b9c6d6;
+  --border-strong: #8595ab;
+  --font-body: 'Sofia Sans', system-ui, sans-serif;
+  --font-display: 'Sofia Sans Extra Condensed', sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.35;
+}
+
+a {
+  color: var(--accent);
+}
+
+a:hover {
+  color: var(--text);
+}
+
+button,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-header {
+  padding: 16px 16px 12px;
+  border-bottom: 1.5px solid var(--text);
+}
+
+.app-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 38px;
+  line-height: 1;
+  letter-spacing: 0.01em;
+}
+
+.app-main {
+  flex: 1;
+  padding: 24px 16px;
+}
+
+.app-footer {
+  padding: 16px;
+  border-top: 1px solid var(--border);
+  color: var(--text-muted);
+  font-size: 14px;
+}
