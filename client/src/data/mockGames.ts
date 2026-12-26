@@ -109,3 +109,16 @@ export const MOCK_GAMES: Game[] = [
     myEntry: null,
   },
 ];
+
+export const MOCK_PLAYERS: Record<string, string[]> = {
+  CZV: ['J. Walker', 'N. Kalinić', 'F. Petrušev'],
+  DUB: ['D. Davis', 'K. Prepelič'],
+  FNB: ['N. Hayes-Davis', 'M. Gudurić'],
+  MAD: ['D. García', 'F. Campazzo', 'W. Tavares'],
+  OLY: ['S. Vezenkov', 'E. Fournier'],
+  PAR: ['M. Petrović', 'N. Ilić', 'C. Jones'],
+  PRS: ['T. J. Shorts', 'N. Hifi'],
+  VAL: ['J. Montero', 'C. Ojeleye'],
+  VIR: ['T. Shengelia', 'M. Belinelli'],
+  ZAL: ['T. Kazlauskas', 'S. Francisco'],
+};

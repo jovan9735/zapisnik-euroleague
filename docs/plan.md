@@ -161,7 +161,7 @@ Posle četvrtog koraka, odnosno 12 sati, imaš aplikaciju koja radi sa probnim p
 - [x] **1. Postavka i provera API-ja (2 h)**
 
   Gotovo je kad se prazna aplikacija pokreće, kod je na GitHubu, a ti imaš sačuvan pravi odgovor API-ja i tip `Game`.
-- [ ] **2. Utakmice sa probnim podacima (4 h)**
+- [x] **2. Utakmice sa probnim podacima (4 h)**
 
   Gotovo je kad možeš da menjaš kolo i tim, a svaka utakmica prikazuje ispravno stanje.
 - [ ] **3. Forma za utisak (3 h)**

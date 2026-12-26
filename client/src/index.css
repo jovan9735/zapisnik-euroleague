@@ -6,6 +6,7 @@
   --text-muted: #4a5870;
   --accent: #1f4fd8;
   --pencil: #c8321f;
+  --danger: #b02a18;
   --border: #b9c6d6;
   --border-strong: #8595ab;
   --font-body: 'Sofia Sans', system-ui, sans-serif;
@@ -254,4 +255,202 @@ textarea {
   margin: 0;
   padding: 24px 16px;
   color: var(--text-muted);
+}
+
+/* Ekran: Utakmica i forma za utisak */
+.back-bar {
+  padding: 8px 16px;
+  border-bottom: 1.5px solid var(--text);
+}
+
+.back-link {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.game-hero {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 20px 16px;
+}
+
+.game-hero-title {
+  margin: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  row-gap: 4px;
+  align-items: center;
+  font-family: var(--font-display);
+  font-size: 40px;
+  line-height: 44px;
+}
+
+.game-hero-score {
+  font-size: 52px;
+}
+
+.game-hero-winner {
+  font-weight: 800;
+}
+
+.game-hero-loser {
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.game-hero-date {
+  margin: 12px 0 0;
+  color: var(--text-muted);
+}
+
+.entry-form {
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.rating-fieldset {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+
+.field-label {
+  display: block;
+  padding: 0;
+  font-weight: 600;
+}
+
+.rating-fieldset .field-label {
+  padding-bottom: 8px;
+}
+
+.rating-options {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  background: var(--surface);
+  border: 1.5px solid var(--border-strong);
+  border-radius: 4px;
+}
+
+.rating-options--error {
+  border-color: var(--danger);
+}
+
+.rating-option {
+  position: relative;
+  height: 64px;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.rating-option + .rating-option {
+  border-left: 1px solid var(--border);
+}
+
+.rating-option:focus-within {
+  outline: 3px solid var(--accent);
+  outline-offset: -3px;
+}
+
+.rating-radio {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.rating-option-circle {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.rating-option-value {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 32px;
+  line-height: 1;
+  pointer-events: none;
+}
+
+.field-error {
+  margin: 8px 0 0;
+  font-weight: 600;
+  color: var(--danger);
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-label-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.char-count {
+  color: var(--text-muted);
+}
+
+.form-select {
+  height: 48px;
+  padding: 0 12px;
+  border: 1.5px solid var(--border-strong);
+  border-radius: 4px;
+  background: var(--surface);
+}
+
+.form-textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1.5px solid var(--border-strong);
+  border-radius: 4px;
+  background: var(--surface);
+  line-height: 1.5;
+  resize: none;
+}
+
+.form-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.primary-button {
+  height: 52px;
+  border: 0;
+  border-radius: 4px;
+  background: var(--accent);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+.danger-link-button {
+  height: 48px;
+  border: 0;
+  background: none;
+  color: var(--danger);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  cursor: pointer;
 }

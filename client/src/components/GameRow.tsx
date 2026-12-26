@@ -1,4 +1,5 @@
 import type { Game } from "../types";
+import { Link } from "react-router-dom";
 
 type GameRowProps = {
     game: Game
@@ -18,7 +19,7 @@ export function GameRow({ game }: GameRowProps) {
         })
 
     return (
-        <a href={`/games/${game.id}`} className="game-row">
+        <Link to={`/games/${game.id}`} className="game-row">
             <span className="game-teams">
                 <span className={homeWon ? 'game-winner' : undefined}>{game.home.name}</span>
                 <span className={awayWon ? 'game-winner' : undefined}>{game.away.name}</span>
@@ -38,6 +39,6 @@ export function GameRow({ game }: GameRowProps) {
                         <span className="game-log-link">Upiši</span>
                         : <span className="game-time">{time}</span>}
             </span>
-        </a >
+        </Link >
     )
 }
